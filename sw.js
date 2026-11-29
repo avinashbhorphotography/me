@@ -4,7 +4,7 @@
 const STATIC_CACHE = 'static-v12';
 const IMAGES_CACHE = 'images-v12';
 const STATIC_ASSETS = ['/', '/site.webmanifest', '/favicon.ico', '/apple-touch-icon.png'];
-const PHOTO_PATH = /\/(images|thumbs)\//;
+const PHOTO_PATH = /\/(images|thumbs|thumbs-sm)\//;
 const IS_LOCALHOST = ['localhost', '127.0.0.1'].includes(self.location.hostname);
 
 const blockedPage = () =>

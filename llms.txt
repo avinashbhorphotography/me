@@ -25,4 +25,3 @@ Prices are starting points in Indian rupees (INR). Travel and stay for destinati
 - [Home](https://www.abphotostudio.in/): about the photographer, services and pricing, and contact form.
 - [Portfolio](https://www.abphotostudio.in/portfolio/): photo galleries by category (wedding, pre-wedding, engagement, fashion, maternity, baby shoots).
 - [Stories](https://www.abphotostudio.in/stories/): curated wedding photobooks and albums you can flip through.
-- [Share](https://www.abphotostudio.in/share/): create a branded share link for a Google Drive photo album.
